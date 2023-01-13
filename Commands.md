@@ -14,7 +14,7 @@
 | git reset HEAD~ | Undo the last commit |
 | git reflog | Local undo history |
 | git remote rm origin | Remove remote setting|
-| git remote add origin [https://PAT@github.com/mooshkid/repositoryname.git] | Add remote repo with PAT |
+| git remote add origin [https://PAT@github.com/mooshkid/repo.git] | Add remote repo with PAT |
 
 <br>
 <br>
